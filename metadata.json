@@ -1,0 +1,6 @@
+{
+  "name": "ARIVU – ಅರಿವು",
+  "description": "Your futuristic Kannada-English personal AI voice assistant inspired by holographic HUD intelligence.",
+  "requestFramePermissions": ["microphone", "geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
